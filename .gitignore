@@ -1,0 +1,24 @@
+# Extracted game assets and user-generated output
+Output/
+
+# Local runtime binaries (game DLLs and third-party audio tools are not redistributed)
+bin/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# User data
+favorites.json
+
+# Editors & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
